@@ -1,0 +1,1146 @@
+fileFormatVersion: 2
+guid: 1e4e028f810e8406f933956ed88b7878
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2211129779388155613
+    second: TurretBaseHead_Sheet_User_0
+  - first:
+      213: 2252593107686764116
+    second: TurretBaseHead_Sheet_User_1
+  - first:
+      213: -3954808384898596796
+    second: TurretBaseHead_Sheet_User_2
+  - first:
+      213: -6795661654423505734
+    second: TurretBaseHead_Sheet_User_3
+  - first:
+      213: 7207630982760774841
+    second: TurretBaseHead_Sheet_User_4
+  - first:
+      213: 7267062428230317758
+    second: TurretBaseHead_Sheet_User_5
+  - first:
+      213: 6002477221398061972
+    second: TurretBaseHead_Sheet_User_6
+  - first:
+      213: -7659974755514265882
+    second: TurretBaseHead_Sheet_User_7
+  - first:
+      213: 9112698996102027662
+    second: TurretBaseHead_Sheet_User_8
+  - first:
+      213: -9124216604289033039
+    second: TurretBaseHead_Sheet_User_9
+  - first:
+      213: 3716816192454759578
+    second: TurretBaseHead_Sheet_User_10
+  - first:
+      213: 2793756490962546493
+    second: TurretBaseHead_Sheet_User_11
+  - first:
+      213: 8996072767812570956
+    second: TurretBaseHead_Sheet_User_12
+  - first:
+      213: 6658646699557738500
+    second: TurretBaseHead_Sheet_User_13
+  - first:
+      213: -8575773650382835715
+    second: TurretBaseHead_Sheet_User_14
+  - first:
+      213: 5842719505436199411
+    second: TurretBaseHead_Sheet_User_15
+  - first:
+      213: 868596759768569351
+    second: TurretBaseHead_Sheet_User_16
+  - first:
+      213: 8188750896028362853
+    second: TurretBaseHead_Sheet_User_17
+  - first:
+      213: -686402994093820904
+    second: TurretBaseHead_Sheet_User_18
+  - first:
+      213: 8992951120078383916
+    second: TurretBaseHead_Sheet_User_19
+  - first:
+      213: 5025868070574601505
+    second: TurretBaseHead_Sheet_User_20
+  - first:
+      213: 8894505633839798810
+    second: TurretBaseHead_Sheet_User_21
+  - first:
+      213: -3471548171312102731
+    second: TurretBaseHead_Sheet_User_22
+  - first:
+      213: 6491702748229821597
+    second: TurretBaseHead_Sheet_User_23
+  - first:
+      213: 6663933235402963337
+    second: TurretBaseHead_Sheet_User_24
+  - first:
+      213: -4196869668697081186
+    second: TurretBaseHead_Sheet_User_25
+  - first:
+      213: -1530222471318095101
+    second: TurretBaseHead_Sheet_User_26
+  - first:
+      213: 6636359659247182531
+    second: TurretBaseHead_Sheet_User_27
+  - first:
+      213: -4603769002824144061
+    second: TurretBaseHead_Sheet_User_28
+  - first:
+      213: -4869380787495799832
+    second: TurretBaseHead_Sheet_User_29
+  - first:
+      213: 5308433259902662139
+    second: TurretBaseHead_Sheet_User_30
+  - first:
+      213: 6631363091855807435
+    second: TurretBaseHead_Sheet_User_31
+  - first:
+      213: -5023978932994180058
+    second: TurretBaseHead_Sheet_User_32
+  - first:
+      213: 9181109454947590901
+    second: TurretBaseHead_Sheet_User_33
+  - first:
+      213: -3355755769550773186
+    second: TurretBaseHead_Sheet_User_34
+  - first:
+      213: -5349743585709889943
+    second: TurretBaseHead_Sheet_User_35
+  - first:
+      213: -4252055737077313592
+    second: TurretBaseHead_Sheet_User_36
+  - first:
+      213: 2689704591922593798
+    second: TurretBaseHead_Sheet_User_37
+  - first:
+      213: -6684379054274804304
+    second: TurretBaseHead_Sheet_User_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_0
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 494
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329f7434e2d7051e0800000000000000
+      internalID: -2211129779388155613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 486
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ea9272f71d24f10800000000000000
+      internalID: 2252593107686764116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_2
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 419
+        width: 96
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44002673ab2bd19c0800000000000000
+      internalID: -3954808384898596796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_3
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 19
+        width: 517
+        height: 467
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4f752fab5f0b1a0800000000000000
+      internalID: -6795661654423505734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_4
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 438
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc3e8fe036a60460800000000000000
+      internalID: 7207630982760774841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_5
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 427
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb67143a6cac9d460800000000000000
+      internalID: 7267062428230317758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_6
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 307
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4932ec9fa351d4350800000000000000
+      internalID: 6002477221398061972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_7
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 247
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eecc1d4b8d42b590800000000000000
+      internalID: -7659974755514265882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_8
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 228
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8958bfa47fc67e70800000000000000
+      internalID: 9112698996102027662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_9
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 204
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc91af2755406180800000000000000
+      internalID: -9124216604289033039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_10
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 182
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a949fae62a8c49330800000000000000
+      internalID: 3716816192454759578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_11
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 190
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fa3c00aba65c620800000000000000
+      internalID: 2793756490962546493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_12
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 179
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f8803e48878dc70800000000000000
+      internalID: 8996072767812570956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_13
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 165
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40857fbe4e3486c50800000000000000
+      internalID: 6658646699557738500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_14
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 135
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffa6c62d4bbcf880800000000000000
+      internalID: -8575773650382835715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_15
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 99
+        width: 48
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f945c32f62851150800000000000000
+      internalID: 5842719505436199411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_16
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 105
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7069f07a620ed0c00800000000000000
+      internalID: 868596759768569351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_17
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 110
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568aee7dd8944a170800000000000000
+      internalID: 8188750896028362853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_18
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 111
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814f5441d186976f0800000000000000
+      internalID: -686402994093820904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_19
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 119
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b29b2a5616dcc70800000000000000
+      internalID: 8992951120078383916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_20
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 110
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125b39ac1687fb540800000000000000
+      internalID: 5025868070574601505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_21
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 100
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a5bb5bfb1af6b70800000000000000
+      internalID: 8894505633839798810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_22
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 91
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2094cc45592dfc0800000000000000
+      internalID: -3471548171312102731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_23
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 72
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d946aa74149271a50800000000000000
+      internalID: 6491702748229821597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_24
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 98
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989fc1778fb0b7c50800000000000000
+      internalID: 6663933235402963337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_25
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 98
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9af2b4b549b1c5c0800000000000000
+      internalID: -4196869668697081186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_26
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 101
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30bb3c115ce83cae0800000000000000
+      internalID: -1530222471318095101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_27
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 83
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2292bf2f5191c50800000000000000
+      internalID: 6636359659247182531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_28
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 64
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b66b6db702c10c0800000000000000
+      internalID: -4603769002824144061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_29
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 84
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3733d09fb7c6cb0800000000000000
+      internalID: -4869380787495799832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_30
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 86
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5fd52bce75ba940800000000000000
+      internalID: 5308433259902662139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_31
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 83
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc393baf895570c50800000000000000
+      internalID: 6631363091855807435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_32
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 73
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cf5d357cd374ab0800000000000000
+      internalID: -5023978932994180058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_33
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 74
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2a12ad76ad96f70800000000000000
+      internalID: 9181109454947590901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_34
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 64
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3465fa38e5fd61d0800000000000000
+      internalID: -3355755769550773186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_35
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 75
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966665e8d84e1c5b0800000000000000
+      internalID: -5349743585709889943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_36
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 55
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf4852e5d9adf4c0800000000000000
+      internalID: -4252055737077313592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_37
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 55
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60088406310c35520800000000000000
+      internalID: 2689704591922593798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurretBaseHead_Sheet_User_38
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 22
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b583ed5aa05c33a0800000000000000
+      internalID: -6684379054274804304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TurretBaseHead_Sheet_User_0: -2211129779388155613
+      TurretBaseHead_Sheet_User_1: 2252593107686764116
+      TurretBaseHead_Sheet_User_10: 3716816192454759578
+      TurretBaseHead_Sheet_User_11: 2793756490962546493
+      TurretBaseHead_Sheet_User_12: 8996072767812570956
+      TurretBaseHead_Sheet_User_13: 6658646699557738500
+      TurretBaseHead_Sheet_User_14: -8575773650382835715
+      TurretBaseHead_Sheet_User_15: 5842719505436199411
+      TurretBaseHead_Sheet_User_16: 868596759768569351
+      TurretBaseHead_Sheet_User_17: 8188750896028362853
+      TurretBaseHead_Sheet_User_18: -686402994093820904
+      TurretBaseHead_Sheet_User_19: 8992951120078383916
+      TurretBaseHead_Sheet_User_2: -3954808384898596796
+      TurretBaseHead_Sheet_User_20: 5025868070574601505
+      TurretBaseHead_Sheet_User_21: 8894505633839798810
+      TurretBaseHead_Sheet_User_22: -3471548171312102731
+      TurretBaseHead_Sheet_User_23: 6491702748229821597
+      TurretBaseHead_Sheet_User_24: 6663933235402963337
+      TurretBaseHead_Sheet_User_25: -4196869668697081186
+      TurretBaseHead_Sheet_User_26: -1530222471318095101
+      TurretBaseHead_Sheet_User_27: 6636359659247182531
+      TurretBaseHead_Sheet_User_28: -4603769002824144061
+      TurretBaseHead_Sheet_User_29: -4869380787495799832
+      TurretBaseHead_Sheet_User_3: -6795661654423505734
+      TurretBaseHead_Sheet_User_30: 5308433259902662139
+      TurretBaseHead_Sheet_User_31: 6631363091855807435
+      TurretBaseHead_Sheet_User_32: -5023978932994180058
+      TurretBaseHead_Sheet_User_33: 9181109454947590901
+      TurretBaseHead_Sheet_User_34: -3355755769550773186
+      TurretBaseHead_Sheet_User_35: -5349743585709889943
+      TurretBaseHead_Sheet_User_36: -4252055737077313592
+      TurretBaseHead_Sheet_User_37: 2689704591922593798
+      TurretBaseHead_Sheet_User_38: -6684379054274804304
+      TurretBaseHead_Sheet_User_4: 7207630982760774841
+      TurretBaseHead_Sheet_User_5: 7267062428230317758
+      TurretBaseHead_Sheet_User_6: 6002477221398061972
+      TurretBaseHead_Sheet_User_7: -7659974755514265882
+      TurretBaseHead_Sheet_User_8: 9112698996102027662
+      TurretBaseHead_Sheet_User_9: -9124216604289033039
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

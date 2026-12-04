@@ -1,0 +1,15 @@
+OK
+startUtc=2026-12-03T02:16:04.0778550Z
+endUtc=2026-12-03T02:23:35.7893360Z
+durationSec=451.7
+result=Succeeded
+totalErrors=0
+totalWarnings=360
+totalSizeBytes=28706306
+outputPath=/Users/yechan/Downloads/gameex/LastLight/Builds/Web
+platform=WebGL
+compression=Gzip
+decompressionFallback=True
+productName=LastLight
+indexExists=True
+

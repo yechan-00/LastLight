@@ -1,0 +1,1 @@
+OK: AppleGothic deleted; Noto source=Assets/Art/Fonts/NotoSansKR/NotoSansKR-Regular.otf

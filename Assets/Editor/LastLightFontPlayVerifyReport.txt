@@ -1,0 +1,64 @@
+OK_EDIT_SAMPLE
+defaultFont=LastLightKorean
+koreanAsset=LastLightKorean
+koreanFamily=Noto Sans KR
+koreanPopulation=Dynamic
+notoFontLoaded=True
+koreanSourcePath=Assets/Art/Fonts/NotoSansKR/NotoSansKR-Regular.otf
+koreanSourceGuid=a1b2c3d4e5f64789a0b1c2d3e4f50617
+probeAddOk=False
+missingProbeChars=LAST LIGHT 게임 시작 무기 선택 조작법 체력 빛 에너지 경험치 레벨 생존 시간 점수 스테이지 보스 레벨업 강화 다시 뽑기 일시정지 결과 메인 메뉴 복귀 다시 시작 ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,():/%+-
+tmpTextCount=48
+TEXT|Description|font=LastLightKorean|text=효과
+TEXT|Heading|font=LastLightKorean|text=설정
+TEXT|Label|font=LastLightKorean|text=뒤로
+TEXT|Label|font=LastLightKorean|text=메인 메뉴
+TEXT|Title|font=LastLightKorean|text=승리
+TEXT|Subtitle|font=LastLightKorean|text=원하는 강화를 선택하세요
+TEXT|Body|font=LastLightKorean|text=조작 WASD / 방향키  조준 마우스  공격 마우스 왼쪽 버튼  일시정지 ESC  목표 타이머가 끝날 때까지 어둠 속에서 살아남으세요.
+TEXT|Label|font=LastLightKorean|text=다시 뽑기
+TEXT|SurvivalLabel|font=LastLightKorean|text=생존
+TEXT|Title|font=LastLightKorean|text=LAST LIGHT
+TEXT|DefeatedText|font=LastLightKorean|text=처치한 적 0
+TEXT|Label|font=LastLightKorean|text=설정
+TEXT|Title|font=LastLightKorean|text=웨이브 2
+TEXT|Description|font=LastLightKorean|text=효과
+TEXT|Label|font=LastLightKorean|text=선택
+TEXT|Title|font=LastLightKorean|text=레벨 업!
+TEXT|VolumeLabel|font=LastLightKorean|text=주 음량
+TEXT|Label|font=LastLightKorean|text=뒤로
+TEXT|Label|font=LastLightKorean|text=선택
+TEXT|LightText|font=LastLightKorean|text=빛 100 / 100
+TEXT|Subtitle|font=LastLightKorean|text=마지막 빛
+TEXT|FullscreenLabel|font=LastLightKorean|text=전체 화면
+TEXT|Label|font=LastLightKorean|text=다시 시작
+TEXT|Label|font=LastLightKorean|text=다시 시작
+TEXT|ScoreText|font=LastLightKorean|text=점수 000000
+TEXT|Label|font=LastLightKorean|text=메인 메뉴
+TEXT|SurvivalText|font=LastLightKorean|text=생존 시간 00:00
+TEXT|LevelText|font=LastLightKorean|text=레벨 01
+TEXT|Subtitle|font=LastLightKorean|text=새로운 적이 다가옵니다
+TEXT|ExpText|font=LastLightKorean|text=경험치 0 / 30
+TEXT|Label|font=LastLightKorean|text=선택
+TEXT|Label|font=LastLightKorean|text=게임 방법
+TEXT|Name|font=LastLightKorean|text=화력 강화
+TEXT|Change|font=LastLightKorean|text=1 → 2
+TEXT|Change|font=LastLightKorean|text=1 → 2
+TEXT|Label|font=LastLightKorean|text=게임 시작
+TEXT|WaveText|font=LastLightKorean|text=웨이브 1
+TEXT|Title|font=LastLightKorean|text=일시정지
+TEXT|Heading|font=LastLightKorean|text=게임 방법
+TEXT|Description|font=LastLightKorean|text=효과
+TEXT|TimerText|font=LastLightKorean|text=00:00
+TEXT|HealthText|font=LastLightKorean|text=체력 5 / 5
+TEXT|Label|font=LastLightKorean|text=게임 종료
+TEXT|ScoreText|font=LastLightKorean|text=점수 000000
+TEXT|Change|font=LastLightKorean|text=1 → 2
+TEXT|Name|font=LastLightKorean|text=화력 강화
+TEXT|Name|font=LastLightKorean|text=화력 강화
+TEXT|Label|font=LastLightKorean|text=계속하기
+hangulTextCount=43
+nonKoreanFontRefCount=0
+appleGothicAssetExists=True
+oflExists=True
+playerLight.maxEnergy=100

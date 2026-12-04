@@ -1,0 +1,46 @@
+# Unity generated (do not upload)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+MemoryCaptures/
+Logs/
+UserSettings/
+*.log
+
+# Keep web submission outputs under Builds/
+# (Library/Temp already excluded above)
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+
+# Unity extras
+sysinfo.txt
+*.stackdump
+InitTestScene*.unity*
+CrashReports/
+AssetStoreTools/
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+MonoBleedingEdge/
+ServerData/
+.plastic/
+*.DotSettings.user

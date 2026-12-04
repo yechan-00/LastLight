@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e36603b3feb344df6a3ad42f9dcb691c, type: 3}
+  m_Name: AutoTurret
+  m_EditorClassIdentifier: Assembly-CSharp::SecondaryWeaponDefinition
+  id: 1
+  displayName: 자동 포탑
+  shortName: 포탑
+  summary: 가장 가까운 적을 자동 공격합니다
+  icon: {fileID: 21300000, guid: b533334b3d384fefb0d2236cf06bd16c, type: 3}

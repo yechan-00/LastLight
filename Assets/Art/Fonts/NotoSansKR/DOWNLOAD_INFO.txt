@@ -1,0 +1,13 @@
+font_name=Noto Sans KR
+file=NotoSansKR-Regular.otf
+weight=Regular
+format=OTF (SubsetOTF/KR)
+version=2.004 (name table: Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603)
+unique_id=2.004;GOOG;NotoSansKR-Regular;ADOBE
+copyright=© 2014-2021 Adobe (http://www.adobe.com/).
+source_repo=https://github.com/notofonts/noto-cjk
+source_path=Sans/SubsetOTF/KR/NotoSansKR-Regular.otf
+license_file=Sans/LICENSE (copied as OFL.txt)
+license=SIL Open Font License 1.1
+download_date_utc=2026-12-03
+file_size_bytes=4644748
